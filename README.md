@@ -1,102 +1,111 @@
-Adds advanced customization to Vanilla Tweaks Armor Stands, including invulnerability, a mace-absorbing shield, and dynamic scaling. Inspired by Roundaround's ArmorStands mod. Perfect for minigames, decoration, and vanilla-friendly servers. Full documentation available on GitHub.
-
-<details>
-<summary>🇬🇧 <b>English</b> (Click to expand)</summary>
-
 # ⚔️ StatuesExtra
 
-A datapack that adds advanced customization mechanics to **Vanilla Tweaks Armor Stands**, directly inspired by [Roundaround's ArmorStands mod](https://modrinth.com/mod/armor-stands). It brings some mod-like features to a 100% vanilla environment.
+**Advanced customization for Vanilla Tweaks Armor Stands — 100% vanilla.**
+
+Inspired by [Roundaround's ArmorStands mod](https://modrinth.com/mod/armor-stands), **StatuesExtra** brings mod-like protection and scaling mechanics to Minecraft data packs. Ideal for minigames, monumental builds, and vanilla-friendly SMP servers.
+
+[![View Source on GitHub](https://img.shields.io/badge/GitHub-Source%20%26%20Docs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tarquitet/armor-statues-extra-datapack)
+[![Host on FreaksMC - Code STATUESEXTRA](https://img.shields.io/badge/Host%20on-FreaksMC%20%7C%20Code%3A%20STATUESEXTRA-2d9c4b?style=for-the-badge)](https://freaksmc.com/?ref=STATUESEXTRA)
+
+---
 
 ## ✨ Features
-- **🛡️ Invulnerability & Slot Lock:** Makes the armor stand immune to all damage and prevents players from stealing or swapping its equipment.
-- **⚔️ Mace Shield:** Spawns an invisible entity that absorbs Mace smash attacks. This prevents the armor stand's pose from breaking and successfully triggers the **Wind Burst** enchantment effect.
-- **⚖️ Dynamic Scale:** Instantly adjust the armor stand's size (0.5x to 3.0x) with built-in safety locks to prevent conflicts.
+
+- **🛡️ Invulnerability & Slot Lock:** Makes armor stands immune to all damage (weapons, explosions, players) and prevents anyone from stealing or swapping their equipment.
+- **⚔️ Mace Shield:** Spawns an invisible hitbox entity that absorbs Mace smash attacks—preserving the statue's pose while still triggering the **Wind Burst** enchantment.
+- **⚖️ Dynamic Scale:** Instantly resize armor stands from `0.5x` to `3.0x` with built-in safety checks to prevent entity conflicts.
 
 ## 🎮 Use Cases
-- **Minigames:** Perfect for recreating mechanics like **Xisumavoid's MaceRace**, where players need to bounce off armor stands without breaking them.
-- **Decoration:** Create monumental statues, detailed miniatures, or secure museum exhibits without worrying about griefing.
-- **Adventure Maps:** Design custom NPCs or bosses with specific sizes and protected gear.
+
+- **Minigames:** Recreate mechanics like **Xisumavoid's MaceRace**, allowing players to bounce off armor stands without breaking them.
+- **Decoration:** Build giant statues, detailed miniatures, or grief-proof museum displays.
+- **Adventure Maps:** Create custom-sized NPCs or bosses with locked, protected gear.
 
 ## 📚 How to Use
-1. Craft a **Book and Quill**.
-2. Sign it with the exact title: `StatuesExtra` (case-sensitive).
-3. The book will automatically transform into the interactive StatuesExtra book.
-4. Hold the book, put in a lectern in front at an armor stand (within 3 blocks, recommended 1 block), and click the buttons in the book to apply changes.
 
-> ⚠️ **CRITICAL WARNINGS**
-> - **Before editing poses:** You **MUST** turn OFF Invulnerability and Mace Shield before using the original Vanilla Tweaks book to edit poses, or the pose might break permanently.
-> - **Scaling restriction:** The system will automatically block size changes if the Mace Shield is active. Turn the shield OFF, adjust the scale, and turn it back ON if needed.
+1. Craft a **Book and Quill**.
+2. Sign it with the exact title: `StatuesExtra` *(case-sensitive)*.
+3. The book will automatically transform into the interactive **StatuesExtra** book.
+4. Hold the book or place it on a lectern in front of an armor stand *(within 3 blocks; 1 block recommended)* and click the options inside to apply changes.
+
+> ⚠️ **Important Warnings**
+> - **Before editing poses:** Turn **OFF** both *Invulnerability* and *Mace Shield* before using the original Vanilla Tweaks book, otherwise the pose may break permanently.
+> - **Scaling restriction:** Size changes are automatically blocked while *Mace Shield* is active. Turn the shield **OFF**, adjust the scale, and turn it back **ON**.
 
 ## 🗑️ Clean Uninstallation
-To prevent invisible villagers from remaining in your world, please uninstall properly:
-1. Run this command: `/function as_extra:uninstall`.
-2. Delete the datapack folder.
-3. Run `/reload`.
-</details>
 
-<br>
+To ensure no invisible helper entities remain in your world:
+1. Run `/function as_extra:uninstall`.
+2. Delete the datapack from your `datapacks` folder.
+3. Run `/reload`.
+
+## 🌐 Need a Server?
+
+Want to use **StatuesExtra** on a server with friends? You can host on [FreaksMC](https://freaksmc.com/?ref=STATUESEXTRA) and install this datapack directly from their built-in Modrinth browser.
+- **First month of the Starter plan is $1**
+- Use code **`STATUESEXTRA`** at checkout to support development at no extra cost.
+
+## 🤝 Credits & License
+
+- **Inspiration:** [Roundaround](https://modrinth.com/mod/armor-stands) *(ArmorStands Mod)* & [Vanilla Tweaks](https://vanillatweaks.net/) *(Armor Statues Datapack)*.
+- **Developer:** Tarquitet_2002
+- **License:** Open source under the **MIT License**. Free to use on public and private servers. Do not re-publish without proper credit.
+
+> **Note:** This datapack does **not** replace the Vanilla Tweaks Armor Statues datapack—it adds a new companion book, and it can also be used standalone if you prefer.
+
+---
+
+*God bless and have a nice week :)*
+
+---
 
 <details>
 <summary>🇪🇸 <b>Español</b> (Haz clic para expandir)</summary>
 
 # ⚔️ StatuesExtra
 
-Un datapack que añade mecánicas de personalización avanzadas a los **Armor Stands de Vanilla Tweaks**, inspirado directamente en el [mod ArmorStands de Roundaround](https://modrinth.com/mod/armor-stands). Trae algunas funciones de mod a un entorno 100% vanilla.
+**Personalización avanzada para los Armor Stands de Vanilla Tweaks — 100% vanilla.**
+
+Inspirado en el [mod ArmorStands de Roundaround](https://modrinth.com/mod/armor-stands), **StatuesExtra** añade mecánicas de protección y escala a un entorno completamente vanilla. Ideal para minijuegos, decoración y servidores SMP.
+
+[![Crea tu servidor en FreaksMC - Código STATUESEXTRA](https://img.shields.io/badge/Servidor%20en-FreaksMC%20%7C%20C%C3%B3digo%3A%20STATUESEXTRA-2d9c4b?style=for-the-badge)](https://freaksmc.com/?ref=STATUESEXTRA)
 
 ## ✨ Características
-- **🛡️ Invulnerabilidad y Bloqueo:** Hace que el armor stand sea inmune a todo daño y evita que los jugadores roben o intercambien su equipamiento.
-- **⚔️ Mace Shield (Escudo de Mazo):** Genera una entidad invisible que absorbe los golpes del mazo. Esto evita que la pose del armor stand se rompa y permite activar correctamente el efecto **Wind Burst**.
-- **⚖️ Escala Dinámica:** Ajusta el tamaño del armor stand al instante (0.5x a 3.0x) con bloqueos de seguridad integrados.
+
+- **🛡️ Invulnerabilidad y Bloqueo:** Hace que el armor stand sea inmune a todo tipo de daño (armas, explosiones, jugadores) y evita que roben o cambien su equipamiento.
+- **⚔️ Mace Shield (Escudo de Mazo):** Genera una entidad invisible que absorbe los golpes del mazo, evitando que la pose se rompa y permitiendo activar el encantamiento **Wind Burst**.
+- **⚖️ Escala Dinámica:** Ajusta el tamaño del armor stand entre `0.5x` y `3.0x` al instante, con bloqueos de seguridad integrados.
 
 ## 🎮 Casos de Uso
-- **Minijuegos:** Perfecto para recrear mecánicas como el **MaceRace de Xisumavoid**, donde los jugadores deben rebotar en armor stands sin romperlos.
-- **Decoración:** Crea estatuas monumentales, miniaturas detalladas o exhibiciones de museos seguras contra el griefing.
-- **Mapas de Aventura:** Diseña NPCs o jefes personalizados con tamaños específicos y equipamiento protegido.
+
+- **Minijuegos:** Ideal para mecánicas como el **MaceRace de Xisumavoid**, donde los jugadores rebotan en armor stands sin destruirlos.
+- **Decoración:** Crea estatuas monumentales, miniaturas o exhibiciones protegidas contra griefing.
+- **Mapas de Aventura:** Diseña NPCs o jefes con tamaños personalizados y equipo bloqueado.
 
 ## 📚 Cómo Usar
-1. Crea un **Libro y Pluma**.
-2. Fírmalo con el título exacto: `StatuesExtra` (respeta las mayúsculas).
-3. El libro se transformará automáticamente en el libro interactivo de StatuesExtra.
-4. Sostén el libro, colócalo en un atril en frente del armorstand (a menos de 3 bloques, se recomienda 1 bloque) y haz clic en los botones del libro para aplicar los cambios.
 
-> ⚠️ **ADVERTENCIAS CRÍTICAS**
-> - **Antes de editar poses:** **DEBES** desactivar la Invulnerabilidad y el Mace Shield antes de usar el libro original de Vanilla Tweaks para editar poses, o la pose podría romperse permanentemente.
-> - **Restricción de escala:** El sistema bloqueará automáticamente los cambios de tamaño si el Mace Shield está activo. Apaga el escudo, ajusta la escala y vuelve a activarlo si es necesario.
+1. Crea un **Libro y Pluma**.
+2. Fírmalo con el título exacto: `StatuesExtra` *(respeta mayúsculas y minúsculas)*.
+3. El libro se transformará automáticamente en el libro interactivo de **StatuesExtra**.
+4. Sostén el libro o colócalo en un atril frente al armor stand *(a menos de 3 bloques; se recomienda 1 bloque)* y haz clic en los botones para aplicar los cambios.
+
+> ⚠️ **Advertencias Importantes**
+> - **Antes de editar poses:** **DEBES** desactivar *Invulnerabilidad* y *Mace Shield* antes de usar el libro original de Vanilla Tweaks, o la pose podría romperse de forma permanente.
+> - **Restricción de escala:** El sistema bloquea los cambios de tamaño mientras *Mace Shield* está activo. Desactívalo, cambia la escala y vuelve a activarlo.
 
 ## 🗑️ Desinstalación Limpia
-Para evitar que queden aldeanos invisibles en tu mundo, desinstálalo correctamente:
-1. Ejecuta este comando: `/function as_extra:uninstall`.
-2. Elimina la carpeta del datapack.
+
+Para evitar que queden entidades invisibles en tu mundo:
+1. Ejecuta `/function as_extra:uninstall`.
+2. Elimina el datapack de la carpeta `datapacks`.
 3. Ejecuta `/reload`.
-</details>
 
-## 🤝 Credits & License
-- **Inspiration:** [Roundaround](https://modrinth.com/mod/armor-stands) (ArmorStands Mod) and [Vanilla Tweaks](https://vanillatweaks.net/) (Armor Statues Datapack).
-- **Development:** Tarquitet_2002
-- **License:** Open source. Free to use on public and private servers. Do not re-publish without proper credit.
+## 🌐 ¿Buscas un Servidor?
 
----
+Si quieres usar **StatuesExtra** con amigos, puedes crear tu servidor en [FreaksMC](https://freaksmc.com/?ref=STATUESEXTRA) e instalar el datapack directo desde su panel con Modrinth integrado.
+- **Primer mes del plan Starter por $1**
+- Usa el código **`STATUESEXTRA`** al pagar para apoyar el desarrollo del proyecto.
 
-🔗 **[View full technical documentation and source code on GitHub](https://github.com/Tarquitet/armor-statues-extra-datapack)**
-
----
-
-Open source under the MIT License. Free to use on public and private servers. Do not re-publish without proper credit to Tarquitet_2002.
-
-<details>
-<summary>FINAL NOTES:</summary>
-
-Remember this datapack not replace Vanilla Tweaks Armor Statues DataPack. It only add a new book.
-And yeah... you can use this without that datapack (if you want).
+> **Nota:** Este datapack **no** reemplaza al Armor Statues de Vanilla Tweaks; solo añade un libro adicional (y también funciona de forma independiente si lo prefieres).
 
 </details>
-
-
-
-<details>
-<summary>Important final note.</summary>
-
-**God** bless and have a *nice* week :)
-
-</details>
-
